@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Geometry Dash Simples</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <div id="score">Pontos: <span id="score-value">0</span></div>
+    <canvas id="game-canvas" width="800" height="400"></canvas>
+    <div id="game-over" class="hidden">
+      <h2>Game Over! 💥</h2>
+      <p>Pontuação final: <span id="final-score">0</span></p>
+      <button id="restart-btn">Jogar Novamente</button>
+    </div>
+    <div id="instructions">Pressione <strong>ESPAÇO</strong> ou <strong>CLIQUE</strong> para pular</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
